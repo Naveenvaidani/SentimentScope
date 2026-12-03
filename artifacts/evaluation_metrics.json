@@ -1,0 +1,103 @@
+{
+  "model_config": {
+    "vocabulary_size": 30522,
+    "context_size": 256,
+    "d_embed": 128,
+    "heads_num": 2,
+    "head_size": 64,
+    "layers_num": 1,
+    "dropout_rate": 0.2,
+    "use_bias": true,
+    "num_classes": 2
+  },
+  "training_hyperparameters": {
+    "epochs": 4,
+    "batch_size": 32,
+    "max_length": 256,
+    "learning_rate": 0.0006,
+    "weight_decay": 0.01,
+    "label_smoothing": 0.05,
+    "optimizer": "AdamW",
+    "scheduler": "CosineAnnealingLR",
+    "embedding_init": "bert-base-uncased PCA projection",
+    "seed": 42,
+    "device": "cpu"
+  },
+  "history": {
+    "train_loss": [
+      0.5202092586941189,
+      0.32669834095107186,
+      0.26528814231819575,
+      0.22748041707674663
+    ],
+    "train_acc": [
+      73.2088888888889,
+      89.2,
+      93.00888888888889,
+      95.10666666666665
+    ],
+    "val_loss": [
+      0.3576753620624542,
+      0.39902445373535156,
+      0.3815526002883911,
+      0.39663676776885987
+    ],
+    "val_acc": [
+      86.44,
+      83.76,
+      86.2,
+      87.32
+    ],
+    "lr": [
+      0.0006,
+      0.0005121320343559641,
+      0.0002999999999999999,
+      8.786796564403574e-05
+    ]
+  },
+  "best_val_accuracy": 87.32,
+  "val_metrics": {
+    "loss": 0.39663676776885987,
+    "accuracy": 87.32,
+    "precision_binary": 0.9043478260869565,
+    "recall_binary": 0.8340016038492382,
+    "f1_binary": 0.8677513558614935,
+    "precision_macro": 0.8755072463768117,
+    "recall_macro": 0.8731061490914187,
+    "f1_macro": 0.8729843986376234,
+    "roc_auc": 0.9530787697337136,
+    "confusion_matrix": [
+      [
+        1143,
+        110
+      ],
+      [
+        207,
+        1040
+      ]
+    ],
+    "num_samples": 2500
+  },
+  "test_metrics": {
+    "loss": 0.5142375690078735,
+    "accuracy": 83.024,
+    "precision_binary": 0.8881158330199324,
+    "recall_binary": 0.75568,
+    "f1_binary": 0.8165629322268326,
+    "precision_macro": 0.8377504812551625,
+    "recall_macro": 0.8302400000000001,
+    "f1_macro": 0.8292909955952508,
+    "roc_auc": 0.9232034848,
+    "confusion_matrix": [
+      [
+        11310,
+        1190
+      ],
+      [
+        3054,
+        9446
+      ]
+    ],
+    "num_samples": 25000
+  }
+}

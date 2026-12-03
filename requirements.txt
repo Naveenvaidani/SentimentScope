@@ -1,0 +1,11 @@
+torch==2.13.0
+transformers==5.14.1
+pandas==2.3.3
+numpy==2.3.5
+matplotlib==3.10.8
+scikit-learn==1.7.2
+tqdm==4.67.3
+jupyter
+nbconvert
+ipykernel
+nbformat
